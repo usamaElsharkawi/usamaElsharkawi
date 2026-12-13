@@ -104,7 +104,7 @@ I am a **Full-Stack Developer** focused on building reliable, scalable software 
 - **Fundamentals of Network Engineering** - [View Repository](https://github.com/usamaElsharkawi/Fundamentals-of-Network-Engineering) - [View Certificate](https://ude.my/UC-c95a8544-8537-421f-b63f-387c94b99c5b)
   *Building a strong foundation in computer networking, covering the OSI/TCP-IP models, routing, switching, and core network protocols.*
 
-- **Fundamentals of Backend Engineering** (In Progress) - [View Repository](https://github.com/usamaElsharkawi/Fundamentals-of-Backend-Engineering)
+- **Fundamentals of Backend Engineering** - [View Repository](https://github.com/usamaElsharkawi/Fundamentals-of-Backend-Engineering) - [View Certificate](https://ude.my/UC-2f98978d-9ba1-4c4f-a213-85344ccad73d)
   *Building a strong foundation in backend engineering, covering APIs, databases, caching, authentication, and system design principles.*
 
 </details>
